@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<REPORT>
+
+	<REPORT_DATOS>
+
+		<RECURSOS>
+
+			<BLOQUE ID="BKSV_TEXTO_INICIO_CARTA"><![CDATA[<p style="font-family:Bankinter;font-size:9pt;text-align:justify">HTML_INICIOModalidad: <NEO_TIPO_SEGURO></p><p style="font-family:Bankinter;font-size:9pt;text-align:justify">N.º de póliza: <NEO_NUM_POLIZA></p><p style="font-family:Bankinter;font-size:9pt;text-align:justify">Fecha de efecto de anulación de póliza: <NEO_FECHA_EFECTO_ANULACION></p>]]></BLOQUE>
+			<BLOQUE ID="BKSV_TEXTO_CUERPO_CARTA3"><![CDATA[<p style="font-family:Bankinter;font-size:9pt;text-align:justify">HTML_TXTCARTA_Estimado Cliente:</p><p style="font-family:Bankinter;font-size:9pt;text-align:justify">Estimado Sr. <NEO_APELLIDOS_TOM>:</p><p style="font-family:Bankinter;font-size:9pt;text-align:justify">Nos  ponemos  en  contacto  con  usted  para  comunicarle  que  el  próximo <NEO_FECHA_RENOVACION> vamos  a renovar su Seguro de Vida Evo Seguridad con número de póliza xxxxxxx con las siguientes condiciones:</p>
+			<p style="font-family:Bankinter;font-size:9pt;text-align:justify">- Capital asegurado: <NEO_CAPITAL_ASEGURADO> €</p>
+			<p style="font-family:Bankinter;font-size:9pt;text-align:justify">- Importe de la prima12: <NEO_PRIMA_TOTAL> ¹</p>
+			<p style="font-family:Bankinter;font-size:9pt;text-align:justify">Si tiene cualquier duda al respecto o desea ampliar información llame a Banca Telefónica al <NEO_TEF_ENTIDAD_BKSV_EVO></p>
+			<p style="font-family:Bankinter;font-size:9pt;text-align:justify">Reciba un cordial saludo,</p>]]></BLOQUE>
+			<BLOQUE ID="BKSV_TEXTO_FIRMA"><![CDATA[<p style="font-family:Bankinter;font-size:9pt;text-align:justify">HTML_TXTFIRMA_Benjamin Iglesias</p><p style="font-family:Bankinter;font-size:9pt;text-align:justify">Director General</p>
+			<p style="font-family:Bankinter;font-size:9pt;text-align:justify">Bankinter Seguros de Vida, S.A.</p>
+			<p style="font-family:Bankinter;font-size:9pt;text-align:justify">Cía. de Seguros y Reaseguros</p>]]></BLOQUE>
+			<BLOQUE ID="BKSV_TEXTO_FIRMA_FIN"><![CDATA[<p style="font-family:Bankinter;font-size:9pt;text-align:justify">HTML_TXTFIRMAFINAL_¹ Recargos e impuestos incluidos a fecha actual.</p>]]></BLOQUE>
+			<BLOQUE ID="BKSV_TXT_RENTABILIDAD"><![CDATA[<p style="font-family:Bankinter;font-size:11pt;text-align:justify">HTML_TXTRENTA_En base a lo establecido en la orden ECC/2329/2014 de 12 de diciembre, la compañía de seguros debe informar de la rentabilidad esperada, relativa a la prestación asegurada por supervivencia y fallecimiento por cualquier causa.</p>]]></BLOQUE>
+			<BLOQUE ID="BKSV_TEXTO_FISCALIDAD_SUCESIONES"><![CDATA[<p style="font-family:Bankinter;font-size:11pt;text-align:justify">HTML_TXTFISCA_<b>Fiscalidad a efectos del Impuesto de Sucesiones</b></p>
+			<p style="font-family:Bankinter;font-size:11pt;text-align:justify">En caso de fallecimiento del Asegurado, cada uno de los Beneficiarios no tributará por las cantidades percibidas por Seguros de Vida hasta 9.195,49 euros siempre que éste resulte ser cónyuge, ascendiente, descendiente, adoptante o adoptado del Tomador fallecido.</p>]]></BLOQUE>
+		</RECURSOS>
+		
+	</REPORT_DATOS>
+</REPORT>		
