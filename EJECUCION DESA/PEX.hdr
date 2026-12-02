@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Header>
+   <Version>101</Version>
+   <PDL>401</PDL>
+   <OutputLength>782</OutputLength>
+   <MessageLength>0</MessageLength>
+   <QueueName>PEX PDF Color Duplex BKSV RENTAS</QueueName>
+   <UserDataLength>0</UserDataLength>
+   <UserData/>
+   <PageCount>0</PageCount>
+   <ReturnCode>8</ReturnCode>
+   <DDAOutputFile>0</DDAOutputFile>
+</Header>

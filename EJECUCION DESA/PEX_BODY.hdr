@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Header>
+   <Version>101</Version>
+   <PDL>26</PDL>
+   <OutputLength>5842</OutputLength>
+   <MessageLength>0</MessageLength>
+   <QueueName>PEX EMAIL Color BKSV RENTAS</QueueName>
+   <UserDataLength>0</UserDataLength>
+   <UserData/>
+   <PageCount>1</PageCount>
+   <ReturnCode>8</ReturnCode>
+   <DDAOutputFile>0</DDAOutputFile>
+</Header>

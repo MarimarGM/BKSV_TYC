@@ -1,0 +1,162 @@
+ *******************************************************************************
+ * OpenText Exstream Version 16.6.20 64-bit
+ * Execution Begins: 12/2/2026   10:21:18
+ * Message File  (193283)
+ *******************************************************************************
+ *******************************************************************************
+ *         Summary of Exstream Run Options                                     *
+ *******************************************************************************
+ *   Run As-Of Date:         Month (12)  Day (2)  Year (2026)
+ *   Control File:           /mnt/HP_Exstream/works/storage/2026/12/02/10/229204/work/1/control.opt
+ *   Control File Encoding:  ISO88591
+ *   Package File (  1):     /var/opt/exstream/pubs/BKSV_TYC_VIDA_EMISION_RENTAS.pub -- Application Package
+ *   Message File:           /mnt/HP_Exstream/works/storage/2026/12/02/10/229204/work/1/ExstreamMessages.dat
+ *   Report  File:           ExstreamReport.dat
+ *   Track   File:           ExstreamTrack.dat
+ *   Non-Queue Output File:  /mnt/HP_Exstream/works/storage/2026/12/02/10/229204/work/1/BKSV_TYC_VIDA_EMISION_RENTAS.out
+ *   Output Directory:  /mnt/HP_Exstream/works/storage/2026/12/02/10/229204/work/1/
+ *   Run Mode:               Production
+ *   Compiled Engine Type:   Release Production
+ *   Program Functions:      Composition
+ *   Error Stop Level:       Severe
+ *   Post Sort Mode:         No
+ *   Create Output Files:    Yes
+ *   Disable Print Files:    No
+ *   Disable Output Sort:    No
+ *   Campaign Report Level:  None
+ *   Tracking DSN:           Exstream Tracking 16.6.20
+ *   Tracking Schema:        None
+ *   Tracking Type:          File
+ *   Tracking Input:         Database
+ *   Verbose Progress:       Automatic
+ *   Overlay Mode:           Based On Printer
+ *   Maximum Overlays:       Based On Printer
+ *   Import Directory:       /mnt/HP_Exstream/pubs/pubs/
+ *   Process Customers:      0 to 999999999 by 1
+ *   File Mapping:           6 Files Are Mapped
+ *       INPUT  ===>  /mnt/HP_Exstream/works/storage/2026/12/02/10/229204/information/INPUT   
+ *       ELEMENTOS_COMUNES  ===>  /mnt/HP_Exstream/pubs/pubs/COMUN/ELEMENTOS_COMUNES.csv   
+ *       REFERENCIAS  ===>  /mnt/HP_Exstream/pubs/pubs/BKSV_TYC/REFERENCIAS.ini   
+ *       LANGUAGES  ===>  /mnt/HP_Exstream/pubs/pubs/BKSV_TYC/LANGUAGES_BKSV_TYC_VIDA_EMISION_RENTAS.csv   
+ *       LANGUAGES_PLANTILLA  ===>  /mnt/HP_Exstream/pubs/pubs/BKSV_TYC/LANGUAGES_BKSV_TYC_VIDA_EMISION_RENTAS.csv   
+ *       RESOURCES  ===>  /mnt/HP_Exstream/pubs/pubs/BKSV_TYC/RESOURCES_BKSV_TYC_VIDA_EMISION_RENTAS.xml   
+ *******************************************************************************
+ *******************************************************************************
+ *         Package File Overview                                               *
+ *******************************************************************************
+ *   Creation Date :         12/02/2026  10:10
+ *   Created By :            DES000\GGMIRE4
+ *   Design Manager Version :1606020
+ *   Package Contents:       Complete
+ *   Package Type:           Full Application Package
+ *   Application:            BKSV_TYC_VIDA_EMISION_RENTAS_V1
+ *   Application revised :   12/02/2026  10:02
+ *   Application version :   1
+ *   Package Object Version: WIP for all users
+ *   Package As-of Date:     Now (12/02/2026  10:10)
+ *   Jurisdictions:          None
+ *   Application Queues:     Enabled
+ *******************************************************************************
+EX003573I (1) The file (ExstreamTrack.dat) (was) opened with large file support.
+ *   Output will be written to Queue files, not the Non-Queue Output File
+EX002697I (1) Data aggregation has been enabled due to XML end tag processing.
+EX003573I (2) The file (/mnt/HP_Exstream/pubs/pubs/BKSV_TYC/RESOURCES_BKSV_TYC_VIDA_EMISION_RENTAS.xml) (was) opened with large 
+              file support.
+EX001821I (1) >>>>>>>>>>>> Reference File: opened file named BKSV_RENTAS_RESOURCES_ALVEO with 6 value sets. <<<<<<<<<<
+EX003573I (3) The file (/mnt/HP_Exstream/pubs/pubs/COMUN/ELEMENTOS_COMUNES.csv) (was) opened with large file support.
+EX001821I (2) >>>>>>>>>>>> Reference File: opened file named Repositorio comun maestro with 69 value sets. <<<<<<<<<<
+EX003573I (4) The file (/mnt/HP_Exstream/pubs/pubs/BKSV_TYC/LANGUAGES_BKSV_TYC_VIDA_EMISION_RENTAS.csv) (was) opened with large 
+              file support.
+EX001821I (3) >>>>>>>>>>>> Reference File: opened file named BKSV_RENTAS_IDIOMAS_EXCEL with 5 value sets. <<<<<<<<<<
+EX003573I (5) The file (/mnt/HP_Exstream/pubs/pubs/BKSV_TYC/REFERENCIAS.ini) (was) opened with large file support.
+EX001912I (1) >>>>>>>>>>>> Initialization File: opening the initialization file named Referencias_RENTAS_BKSV. <<<<<<<<<<<<
+EX003573I (6) The file (/mnt/HP_Exstream/works/storage/2026/12/02/10/229204/work/1/REPORT) (was) opened with large file support.
+EX003573I (7) The file (/mnt/HP_Exstream/works/storage/2026/12/02/10/229204/work/1/RENAME) (was) opened with large file support.
+EX001800I (1) >>>>>>>>>>>> Driver File: opening the customer driver file named BKSV_RENTAS. <<<<<<<<<<<<
+EX003573I (8) The file (/mnt/HP_Exstream/works/storage/2026/12/02/10/229204/information/INPUT) (was) opened with large file 
+              support.
+ *******************************************************************************
+ *   Rules on Queues processed AFTER composition because of variables used in rules.
+EX001000I (1) ********************* Customer 1: ID:COL#0005411683   Starts at input record 6 (byte 76)
+EX003524W (1) A reference value () could not be found in a reference file (BKSV_RENTAS_RESOURCES_ALVEO). No value was set.
+EX001002I (1) ======= Initial customer data read for  1: ID:COL#0005411683
+EX003573I (9) The file (/mnt/HP_Exstream/pubs/pubs/BKSV_TYC/textos/BKSV_TEXTO_MAIL_PEX_CARTADEV.rtf) (was) opened with large file 
+              support.
+EX002533E (1) The font named (Bankinter, Size 12) is not on your system. The font has been replaced with the font named 
+              (Bankinter, Size 11). The pages may not print correctly.
+EX002533E (2) The font named (Bankinter, Size 12) is not on your system. The font has been replaced with the font named 
+              (Bankinter, Size 11). The pages may not print correctly.
+EX002533E (3) The font named (Bankinter, Size 12) is not on your system. The font has been replaced with the font named 
+              (Bankinter, Size 11). The pages may not print correctly.
+EX002533E (4) The font named (Bankinter, Size 12) is not on your system. The font has been replaced with the font named 
+              (Bankinter, Size 11). The pages may not print correctly.
+EX002533E (5) The font named (Bankinter, Size 12) is not on your system. The font has been replaced with the font named 
+              (Bankinter, Size 11). The pages may not print correctly.
+EX002533E (6) The font named (Bankinter, Size 12) is not on your system. The font has been replaced with the font named 
+              (Bankinter, Size 11). The pages may not print correctly.
+EX002533E (7) The font named (Bankinter, Size 12) is not on your system. The font has been replaced with the font named 
+              (Bankinter, Size 11). The pages may not print correctly.
+EX002533E (8) The font named (Bankinter, Size 12) is not on your system. The font has been replaced with the font named 
+              (Bankinter, Size 11). The pages may not print correctly.
+EX002533E (9) The font named (Bankinter, Size 12) is not on your system. The font has been replaced with the font named 
+              (Bankinter, Size 11). The pages may not print correctly.
+EX002533E (10) The font named (Bankinter, Size 12) is not on your system. The font has been replaced with the font named 
+              (Bankinter, Size 11). The pages may not print correctly.
+EX002533E (11) The font named (Arial, Size 12) is not on your system. The font has been replaced with the font named (Arial, Size 
+              11). The pages may not print correctly.
+EX003573I (10) The file (/mnt/HP_Exstream/pubs/pubs/BKSV_TYC/logos/PIE_0423_BKSV.jpg) (was) opened with large file support.
+EX003690W (1) The variable named "NEO_IND_PRP" is included in the imported document but is not referenced in the application.
+EX004034W (1) Text exceeds bottom of cell at row 1, column 2 in table named Tbl_SaltoPagina. Text will be cut off.
+EX003690W (2) The variable named "NEO_IND_PRP" is included in the imported document but is not referenced in the application.
+EX004034W (2) Text exceeds bottom of cell at row 1, column 2 in table named Tbl_SaltoPagina. Text will be cut off.
+EX003690W (3) The variable named "NEO_IND_PRP" is included in the imported document but is not referenced in the application.
+EX004034W (3) Text exceeds bottom of cell at row 1, column 2 in table named Tbl_SaltoPagina. Text will be cut off.
+EX003690W (4) The variable named "NEO_IND_PRP" is included in the imported document but is not referenced in the application.
+EX004034W (4) Text exceeds bottom of cell at row 1, column 2 in table named Tbl_SaltoPagina. Text will be cut off.
+EX004146W (1) Table rows set to split across pages are not supported in UDL output types. Rows will print on a single page and 
+              may cause output inconsistencies.
+EX004146W (2) Table rows set to split across pages are not supported in UDL output types. Rows will print on a single page and 
+              may cause output inconsistencies.
+EX004146W (3) Table rows set to split across pages are not supported in UDL output types. Rows will print on a single page and 
+              may cause output inconsistencies.
+EX004146W (4) Table rows set to split across pages are not supported in UDL output types. Rows will print on a single page and 
+              may cause output inconsistencies.
+EX004146W (5) Table rows set to split across pages are not supported in UDL output types. Rows will print on a single page and 
+              may cause output inconsistencies.
+EX004146W (6) Table rows set to split across pages are not supported in UDL output types. Rows will print on a single page and 
+              may cause output inconsistencies.
+EX004146W (7) Table rows set to split across pages are not supported in UDL output types. Rows will print on a single page and 
+              may cause output inconsistencies.
+EX004146W (8) Table rows set to split across pages are not supported in UDL output types. Rows will print on a single page and 
+              may cause output inconsistencies.
+EX004146W (9) Table rows set to split across pages are not supported in UDL output types. Rows will print on a single page and 
+              may cause output inconsistencies.
+EX004146W (10) Table rows set to split across pages are not supported in UDL output types. Rows will print on a single page and 
+              may cause output inconsistencies.
+EX004146W (11) Table rows set to split across pages are not supported in UDL output types. Rows will print on a single page and 
+              may cause output inconsistencies.
+EX004146W (12) Table rows set to split across pages are not supported in UDL output types. Rows will print on a single page and 
+              may cause output inconsistencies.
+EX004146W (13) Table rows set to split across pages are not supported in UDL output types. Rows will print on a single page and 
+              may cause output inconsistencies.
+EX004146W (14) Table rows set to split across pages are not supported in UDL output types. Rows will print on a single page and 
+              may cause output inconsistencies.
+EX004146W (15) Table rows set to split across pages are not supported in UDL output types. Rows will print on a single page and 
+              may cause output inconsistencies.
+EX004146W (16) Table rows set to split across pages are not supported in UDL output types. Rows will print on a single page and 
+              may cause output inconsistencies.
+EX003514E (1) The Report filename variable (bksv_rentas_gesdoc_doc_nombre_xml) did not have a value in queue (GES_DOC PDF Color 
+              Simplex BKSV RENTAS ONLINE). The name EXSTREAM was used.
+ *************************************************************************
+ DrawPart PDL Print Memory - Total:  2983132
+ *************************************************************************
+ Number of messages issued:     55    total called:  99
+ Number of customers processed: 1
+ Number of customer communications produced: 1
+ Number of pages processed:     49    (4 blank)
+ Program start & end:           12/02/2026 10:21:18 - 10:21:19
+ Elapsed wall clock time:       00:00:01
+ Elapsed CPU time:              0.09  sec SETUP  0.81  sec TOTAL
+ CPU Performance:               217778 Pgs/Hr  60.5 Pgs/Sec
+ High-Volume Performance Est:   244728 Pgs/Hr  68.0 Pgs/Sec
+ Wall clock performance:        176400 Pgs/Hr  49.0 Pgs/Sec
